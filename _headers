@@ -1,0 +1,9 @@
+/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/open-db/*/index.json
+  Cache-Control: public, max-age=86400
+
+/categories.json
+  Cache-Control: public, max-age=86400

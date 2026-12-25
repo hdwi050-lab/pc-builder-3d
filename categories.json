@@ -1,0 +1,50 @@
+{
+  "totalParts": 13162,
+  "totalCategories": 11,
+  "categories": [
+    {
+      "name": "RAM",
+      "count": 4893
+    },
+    {
+      "name": "Storage",
+      "count": 3507
+    },
+    {
+      "name": "PSU",
+      "count": 3336
+    },
+    {
+      "name": "Speaker",
+      "count": 578
+    },
+    {
+      "name": "Webcam",
+      "count": 298
+    },
+    {
+      "name": "ThermalCompound",
+      "count": 229
+    },
+    {
+      "name": "PrebuiltDesktop",
+      "count": 206
+    },
+    {
+      "name": "SoundCard",
+      "count": 84
+    },
+    {
+      "name": "Stand",
+      "count": 23
+    },
+    {
+      "name": "VRHeadset",
+      "count": 4
+    },
+    {
+      "name": "WallMountable",
+      "count": 4
+    }
+  ]
+}
